@@ -1,7 +1,9 @@
-#include <stdio.h> //biblioteca de comunicação com o usuário
-#include <stdlib.h> //biblioteca de alocação de espaço em memória
-#include <locale.h> //biblioteca de alocações de texto por região
-#include <string.h> //biblioteca responsável por cuidar das strings
+#include <stdio.h> //biblioteca de comunicaï¿½ï¿½o com o usuï¿½rio
+#include <stdlib.h> //biblioteca de alocaï¿½ï¿½o de espaï¿½o em memï¿½ria
+#include <locale.h> //biblioteca de alocaï¿½ï¿½es de texto por regiï¿½o
+#include <string.h> //biblioteca responsï¿½vel por cuidar das strings
+
+// teste p/ branch1
 
 int registro()
 {
@@ -17,7 +19,7 @@ int registro()
 		scanf("%s", cpf);
 		
 		strcpy(arquivo,cpf); //Copia os valores das strings
-//		arquivo = cpf --> não funciona pra string
+//		arquivo = cpf --> nï¿½o funciona pra string
 
 		FILE *file; // cria o arquivo
 		file = fopen(arquivo, "w"); // cria o arquivo
@@ -75,12 +77,12 @@ int consulta()
 		
 		if(file == NULL)
 		{
-				printf("Não foi possível abrir o arquivo, não localizado\n");
+				printf("Nï¿½o foi possï¿½vel abrir o arquivo, nï¿½o localizado\n");
 		}
 		
 		while(fgets(conteudo,200,file)!=NULL)
 		{
-				printf("\nEssas são as informações do usuário: ");
+				printf("\nEssas sï¿½o as informaï¿½ï¿½es do usuï¿½rio: ");
 				printf("%s", conteudo);
 				printf("\n\n");
 		}
@@ -96,7 +98,7 @@ int deletar()
 		
 		char cpf[40];
 		
-		printf("Digite o CPF do usuário a ser deletado: ");
+		printf("Digite o CPF do usuï¿½rio a ser deletado: ");
 		scanf("%s", cpf);
 		
 		remove(cpf);
@@ -106,7 +108,7 @@ int deletar()
 		
 		if (file == NULL)
 		{
-			printf("O usuário não se encontra no sistema!\n");
+			printf("O usuï¿½rio nï¿½o se encontra no sistema!\n");
 			system("pause");
 		}
 		
@@ -125,14 +127,14 @@ int main()
 	{
 		system("cls"); // limpar a tela
 		
-		printf("### Cartório da EBAC ###\n\n"); // \n pula linha, é o enter
-		printf("Escolha a opçáo desejada do menu:\n\n");
-		// printf("\tola mundo"); \t dá um tab
+		printf("### Cartï¿½rio da EBAC ###\n\n"); // \n pula linha, ï¿½ o enter
+		printf("Escolha a opï¿½ï¿½o desejada do menu:\n\n");
+		// printf("\tola mundo"); \t dï¿½ um tab
 		printf("\t1 - Registrar nomes\n");
 		printf("\t2 - Consultar nomes\n");
 		printf("\t3 - Deletar nomes\n");
 		printf("\t4 - Deletar nomes\n\n");
-		printf("Opção: ");
+		printf("Opï¿½ï¿½o: ");
 		
 		scanf("%d", &opcao);
 		
@@ -153,17 +155,17 @@ int main()
 			break;
 			
 			case 4:
-				printf("Obrigado por usar o sistema Cartório EBAC\n");
+				printf("Obrigado por usar o sistema Cartï¿½rio EBAC\n");
 				return 0;
 			break;
 			
 			default:
-				printf("Essa opção não está disponível!\n");
+				printf("Essa opï¿½ï¿½o nï¿½o estï¿½ disponï¿½vel!\n");
 				system("pause");
 			break;
 		}
 	}	 
 
-//	printf("Esse Software é meu\n");
+//	printf("Esse Software ï¿½ meu\n");
 }
 
